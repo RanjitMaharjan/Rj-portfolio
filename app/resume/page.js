@@ -15,7 +15,7 @@ export default function ResumePage() {
             <h1 className="page-title">Resume</h1>
             <p className="section-description">A brief overview of my professional background and skills.</p>
           </div>
-          <a className="button button-primary" href="/resume.pdf" download>Download PDF ↓</a>
+          <a className="button button-primary" href="/Ranjit Maharjan Resume.pdf" download>Download PDF ↓</a>
         </div>
 
         <div className="resume-header">
